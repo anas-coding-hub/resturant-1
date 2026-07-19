@@ -113,7 +113,7 @@ function saveData() {
 
 // 5. WhatsApp Logic
 function checkoutWhatsApp() {
-    const phone = "923292541065";
+    const phone = "92329251065";
     let bill = cart.reduce((s, i) => s + i.price, 0);
     let msg = "*HAMZA RESTAURANT ORDER*%0A%0A";
     cart.forEach((item, index) => {
