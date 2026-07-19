@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hamza Restaurant | Order Now</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+
+    <!-- Header Section -->
+    <header>
+        <div class="top-nav">
+            <button id="admin-login-btn" onclick="showLoginModal()"><i class="fa fa-lock"></i> Manager Login</button>
+            <button id="admin-logout-btn" class="hidden" onclick="logout()"><i class="fa fa-sign-out-alt"></i> Logout</button>
+        </div>
+        <div class="brand">
+            <h1>HAMZA</h1>
+            <div class="badge">RESTAURANT</div>
+            <p class="tagline">Good Food, Good Mood</p>
+        </div>
+        <div class="promo-bar">FREE DELIVERY AT OVERALL YOUNGABAD</div>
+    </header>
+
+    <!-- Admin Panel (Add New Items) -->
+    <section id="admin-panel" class="admin-panel hidden">
+        <div class="admin-card">
+            <h3><i class="fa fa-plus-circle"></i> Add New Item</h3>
+            <div class="add-form">
+                <input type="text" id="new-name" placeholder="Item Name (e.g. Zinger)">
+                <input type="number" id="new-price" placeholder="Price (Rs)">
+                <select id="new-cat">
+                    <option value="Fast Food">Fast Food</option>
+                    <option value="Paratha & Chai">Paratha & Chai</option>
+                </select>
+                <button onclick="addItem()">Add to Menu</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Main Menu Area -->
+    <main>
+        <div class="section-title"><span>FAST FOOD MENU</span></div>
+        <div class="menu-grid" id="fast-food-container"></div>
+
+        <div class="section-title"><span>PARATHA & CHAI MENU</span></div>
+        <div class="menu-grid" id="paratha-container"></div>
+    </main>
+
+    <!-- Floating Order Bar -->
+    <div id="order-bar" class="order-bar hidden">
+        <div class="order-text">
+            <span id="items-count">0 Items</span>
+            <strong id="total-price">Rs. 0</strong>
+        </div>
+        <button class="wa-btn" onclick="checkoutWhatsApp()">
+            ORDER ON WHATSAPP <i class="fab fa-whatsapp"></i>
+        </button>
+    </div>
+
+    <!-- Login Popup (Hidden by default) -->
+    <div id="login-modal" class="modal hidden">
+        <div class="modal-content">
+            <h2>Manager Login</h2>
+            <input type="password" id="admin-password" placeholder="Enter Password">
+            <p id="login-error" class="error-text hidden">Ghalat Password!</p>
+            <div class="modal-btns">
+                <button class="btn-cancel" onclick="hideLoginModal()">Cancel</button>
+                <button class="btn-login" onclick="verifyPassword()">Login</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>

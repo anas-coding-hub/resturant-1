@@ -1,0 +1,53 @@
+:root {
+    --yellow: #ffcc00;
+    --black: #1a1a1a;
+    --white: #ffffff;
+}
+
+* { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Arial Black', sans-serif; }
+body { background: #f0f0f0; padding-bottom: 100px; }
+
+/* Utility */
+.hidden { display: none !important; }
+
+/* Header */
+header { background: var(--black); color: var(--yellow); text-align: center; padding: 20px 10px; border-bottom: 5px solid var(--yellow); }
+.top-nav { display: flex; justify-content: flex-end; }
+#admin-login-btn, #admin-logout-btn { background: none; border: 1px solid var(--yellow); color: var(--yellow); padding: 5px 10px; border-radius: 5px; cursor: pointer; font-size: 12px; }
+
+.brand h1 { font-size: 3.5rem; font-style: italic; letter-spacing: -2px; }
+.badge { background: var(--yellow); color: var(--black); display: inline-block; padding: 5px 25px; font-weight: 900; border-radius: 4px; margin-top: -10px; }
+.tagline { font-size: 12px; margin-top: 5px; font-weight: normal; font-family: serif; color: white; }
+.promo-bar { background: var(--yellow); color: var(--black); padding: 10px; margin-top: 20px; font-weight: bold; text-transform: uppercase; }
+
+/* Menu Display */
+.section-title { text-align: center; margin: 30px 0 15px; }
+.section-title span { background: var(--black); color: var(--white); padding: 10px 40px; font-size: 1.2rem; clip-path: polygon(10% 0, 90% 0, 100% 50%, 90% 100%, 10% 100%, 0 50%); }
+
+.menu-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(160px, 1fr)); gap: 15px; padding: 15px; }
+.item-card { background: white; border: 2px solid #ddd; padding: 15px; border-radius: 10px; text-align: center; box-shadow: 0 4px 10px rgba(0,0,0,0.1); }
+.item-card h3 { font-size: 0.9rem; min-height: 40px; text-transform: uppercase; color: #333; }
+.item-card .price { color: #d32f2f; font-size: 1.3rem; font-weight: bold; display: block; margin: 10px 0; }
+
+.add-btn { background: var(--yellow); border: 2px solid var(--black); color: var(--black); width: 100%; padding: 10px; font-weight: bold; border-radius: 5px; cursor: pointer; }
+.delete-btn { background: #ff4444; color: white; border: none; padding: 5px; width: 100%; margin-top: 10px; border-radius: 4px; font-size: 11px; cursor: pointer; }
+
+/* Admin Dashboard Section */
+.admin-panel { padding: 20px; }
+.admin-card { background: white; padding: 20px; border-radius: 10px; border: 2px dashed var(--black); }
+.add-form { display: flex; flex-direction: column; gap: 10px; margin-top: 10px; }
+.add-form input, .add-form select { padding: 12px; border: 1px solid #ccc; border-radius: 5px; }
+.add-form button { background: var(--black); color: var(--yellow); padding: 12px; border: none; font-weight: bold; border-radius: 5px; cursor: pointer; }
+
+/* Floating WhatsApp Bar */
+.order-bar { position: fixed; bottom: 0; width: 100%; background: var(--black); color: white; display: flex; justify-content: space-between; align-items: center; padding: 15px 20px; z-index: 100; }
+.wa-btn { background: #25D366; color: white; border: none; padding: 12px 25px; border-radius: 50px; font-weight: bold; cursor: pointer; font-size: 0.9rem; }
+
+/* Login Modal */
+.modal { position: fixed; top: 0; left: 0; width: 100%; height: 100%; background: rgba(0,0,0,0.8); display: flex; justify-content: center; align-items: center; z-index: 2000; }
+.modal-content { background: white; padding: 30px; border-radius: 15px; width: 90%; max-width: 350px; text-align: center; }
+.modal-content input { width: 100%; padding: 12px; margin: 15px 0; border: 2px solid #ddd; border-radius: 5px; text-align: center; font-size: 1.2rem; }
+.modal-btns { display: flex; gap: 10px; }
+.btn-login { background: var(--black); color: var(--yellow); border: none; padding: 10px; flex: 1; border-radius: 5px; font-weight: bold; }
+.btn-cancel { background: #eee; border: none; padding: 10px; flex: 1; border-radius: 5px; }
+.error-text { color: red; font-size: 12px; margin-bottom: 10px; }
